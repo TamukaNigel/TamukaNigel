@@ -105,7 +105,7 @@ My academic interests and contributions include research in:
 - **Publisher:** IEEE Xplore
 - **Publication:** IEEE Access
 - **Year:** 2024
-- **DOI:**10.1109/ACCESS.2024.3494660
+- **DOI:** 10.1109/ACCESS.2024.3494660
 
 [View Publication on IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/10749824)
 
@@ -128,7 +128,7 @@ Feel free to explore my repositories, share ideas, or connect for research and e
 
 **Engineering | Research | Innovation | Technology**
 
-- 📫 How to reach me? Via Email (tamukanigelsamuriwo@gmail.com) or Phone (+27691370554)- 
+- 📫 How to reach me? Via Email (tamukanigelsamuriwo@gmail.com) or Phone (+27691370554)
 
 <!---
 TamukaNigel/TamukaNigel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
