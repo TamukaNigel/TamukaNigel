@@ -100,6 +100,24 @@ My academic interests and contributions include research in:
 - Machine learning approaches for environmental monitoring.
 - Hyperspectral and multispectral satellite data analysis.
 
+**Comparative Review of Remote Sensing Methods for Ocean Plastic Litter Detection**
+
+- **Publisher:** IEEE Xplore
+- **Publication:** IEEE Access
+- **Year:** 2024
+- **DOI:**10.1109/ACCESS.2024.3494660
+
+[View Publication on IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/10749824)
+
+**Spectral Signature Characterization of Ocean Plastics Using PRISMA L1 Hyperspectral Data**
+
+- **Publisher:** IEEE Xplore
+- **Publication:** 2025 5th International Conference on Electrical, Computer and Energy Technologies (ICECET) 
+- **Year:** 2026
+- **DOI:** 10.1109/ICECET63943.2025.11472463
+
+[View Publication on IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11472463)
+
 I am also involved in engineering education, technical instruction, practical laboratory development, and the preparation of engineering learning materials.
 
 ### 🤝 Let's Connect
